@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: #1565c0;
+    color: white;
+    padding: 30px;
+    font-size: 40px;
+    text-align: center;
+}
+
+p {
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 20px;
+}
+
+span {
+    font-weight: bolder;
+    margin-right: 10px;
+}
+
+
+/* Hide all messages initially */
+
+#correct1,
+#incorrect1,
+#correct2,
+#incorrect2,
+#correct3,
+#incorrect3,
+#correct4,
+#incorrect4,
+#correct5,
+#incorrect5 {
+    display: none;
+}
+
+
+/* Q1 - Correct Answer: New Delhi */
+
+#delhi:checked~#correct1 {
+    display: block;
+}
+
+#mumbai:checked~#incorrect1,
+#kolkata:checked~#incorrect1,
+#chennai:checked~#incorrect1 {
+    display: block;
+}
+
+
+/* Q2 - Correct Answer: Jupiter */
+
+#jupiter:checked~#correct2 {
+    display: block;
+}
+
+#earth:checked~#incorrect2,
+#mars:checked~#incorrect2,
+#venus:checked~#incorrect2 {
+    display: block;
+}
+
+
+/* Q3 - Correct Answer: 7 */
+
+#seven:checked~#correct3 {
+    display: block;
+}
+
+#five:checked~#incorrect3,
+#six:checked~#incorrect3,
+#eight:checked~#incorrect3 {
+    display: block;
+}
+
+
+/* Q4 - Correct Answer: Cheetah */
+
+#cheetah:checked~#correct4 {
+    display: block;
+}
+
+#lion:checked~#incorrect4,
+#tiger:checked~#incorrect4,
+#horse:checked~#incorrect4 {
+    display: block;
+}
+
+
+/* Q5 - Correct Answer: Pacific Ocean */
+
+#pacific:checked~#correct5 {
+    display: block;
+}
+
+#atlantic:checked~#incorrect5,
+#indian:checked~#incorrect5,
+#arctic:checked~#incorrect5 {
+    display: block;
+}
+
+
+/* Correct Message */
+
+#correct1,
+#correct2,
+#correct3,
+#correct4,
+#correct5 {
+    margin-top: 20px;
+    background-color: #2196f3;
+    color: white;
+    padding: 20px;
+}
+
+
+/* Incorrect Message */
+
+#incorrect1,
+#incorrect2,
+#incorrect3,
+#incorrect4,
+#incorrect5 {
+    margin-top: 20px;
+    background-color: #0d47a1;
+    color: white;
+    padding: 20px;
+}
